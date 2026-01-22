@@ -1,0 +1,57 @@
+nav{
+    background-color: rgb(25, 25, 79);
+}
+.sidebar{
+    width: 270px;
+    height: 85vh;
+    background-color: rgb(191, 219, 244);
+    position: fixed;
+    left: -270px;
+    transition: 0.3s;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.sidebar.visible {
+    left: 0;      
+    
+}
+.sidebar ul li{
+    background-color: aliceblue;
+    border-radius: 5px;
+}
+#toggleBtn{
+    /* background-color: rgb(157, 200, 237); */
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute;
+    top: 60px;
+    z-index: 1;
+}
+.add{
+    background-color: rgb(25, 25, 79);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+thead th{
+    background-color: rgb(25, 25, 79)!important;
+    color: white!important;
+}
+tbody td            {
+    background-color: rgb(157, 200, 237)!important;
+
+}
+.modal-body input{
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+footer{    
+    background-color: rgb(25, 25, 79);
+position: fixed;
+    bottom: 0;
+    width: 100%;
+}
